@@ -41,3 +41,14 @@ That writes `public/data/roads.json` and the two WebP road images. District outl
 ## Licence note
 
 Roads © OpenStreetMap contributors. Population © WorldPop (CC BY 4.0). Facility list from Esri India’s Living Atlas via the indian_facilities archive — see the page for sources and limits.
+
+## GitHub Pages
+
+The site is built for `https://nithinkumar-99.github.io/all-roads-lead-to-a-hospital/`.
+
+Turn Pages on once under **Settings → Pages**:
+
+- **Source:** Deploy from a branch
+- **Branch:** `gh-pages` / `/` (root)
+
+Or choose **GitHub Actions** and re-run the *Deploy to GitHub Pages* workflow.
